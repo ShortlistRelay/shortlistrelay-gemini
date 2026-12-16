@@ -1,0 +1,12 @@
+description = "Screen sales agencies by market, scope, budget and term"
+prompt = """
+Use ShortlistRelay match_sales_agencies for the following scenario.
+{{args}}
+Ask for missing buyer country, target market, sales scope, monthly USD budget
+or whole months. Use other for unlisted countries. Exclude personal information.
+Report candidate names, period base USD, fees, commitments, source URLs and
+dates. Mark null amounts as requiring a quote. Explain any coverage uncertainty.
+If no records match, say so. If the tool is unavailable, link to
+https://shortlistrelay.com/en/costs/sales-outsourcing-agencies/#match.
+Do not draft or send requests.
+"""

@@ -1,0 +1,14 @@
+{
+  "name": "shortlistrelay",
+  "version": "0.1.0",
+  "mcpServers": {
+    "shortlistrelay": {
+      "httpUrl": "https://shortlistrelay.com/mcp",
+      "includeTools": [
+        "search_offers", "get_offer", "compare_offers", "estimate_pilot",
+        "compare_sales_routes", "match_sales_agencies",
+        "draft_sales_intro", "draft_agency_intro"
+      ]
+    }
+  }
+}

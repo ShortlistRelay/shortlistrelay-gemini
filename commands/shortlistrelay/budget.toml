@@ -1,0 +1,11 @@
+description = "Compare an SDR hire, an agency and an AI subscription in USD"
+prompt = """
+Use ShortlistRelay compare_sales_routes for the following budget scenario.
+{{args}}
+Ask for missing hire country, whole months or monthly USD budget before calling.
+Send only structured scenario inputs. Exclude contact details. If the tool is
+unavailable, link to https://shortlistrelay.com/calculator instead of guessing.
+Show total USD, setup, management, remaining budget, assumptions and dated
+source URLs for each route. Flag unknowns and different deliverables.
+Never promise results or send an introduction.
+"""
